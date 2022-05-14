@@ -1,2 +1,0 @@
-# Software installation guide for Wii Mini with WiFi module installed
-If you decided to not install WiFi module and only use WiiMini-SDRST modification follow guide below. It covers all steps and software used to patch IOS modules to allow installing full System Menu.
