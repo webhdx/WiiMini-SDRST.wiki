@@ -13,7 +13,7 @@ Download `full_backup_latest_ios.nus` script from [the gist I made](https://gist
 ### Downloading IOS modules
 1. Launch NUS Downloader.
 
-[[images/NUSD_Window.jpg]]
+[[images//NUSD_Window.jpg]]
 
 2. Check `Pack WAD` option, other options are not important but you can uncheck some of the options to speed up the process. Refer to the screenshot above.
 3. Click `Scripts -> Load NUS Script` and select `full_backup_latest_ios.nus` file.
