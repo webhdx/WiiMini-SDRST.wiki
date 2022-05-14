@@ -2,7 +2,7 @@
 In order to proceed you need to install Homebrew Channel first. Wii Mini can be exploited using BlueBomb hack. Follow guide here: https://wii.guide/bluebomb to install GBC. Do not bother installing Priiloader and patching cIOS because it will be some of the steps from the guides in this Wiki.
 
 # Follow specific software guide
-Based on the fact of wireless module being installed in your console, choose correct guide to follow:
+Depending on the wireless module being installed or not, choose correct guide to follow:
 * [Software guide (WiFi module installed)](Software-guide-(WiFi-module-installed).md)
 * [Software guide (no WiFi module)](Software-guide-(no-WiFi-module).md)
 

@@ -13,14 +13,14 @@ Download `full_backup_latest_ios.nus` script from [the gist I made](https://gist
 ### Downloading IOS modules
 1. Launch NUS Downloader.
 
-![NUSD Window](/images/NUSD_Window.jpg)
+[[images/NUSD_Window.jpg]]
 
 2. Check `Pack WAD` option, other options are not important but you can uncheck some of the options to speed up the process. Refer to the screenshot above.
 3. Click `Scripts -> Load NUS Script` and select `full_backup_latest_ios.nus` file.
-4. It will automatically start downloading all IOS modules and seve them in `scripts/full_backup_latest_ios.nus_output` directory.
+4. It will automatically start downloading all IOS modules and save them in `scripts/full_backup_latest_ios.nus_output` directory.
 5. Go to the directory where files have been downloaded and use file explorer to filter all `*.wad` files:
 
-![Filtering *.wad files in file explorer](/images/FileExplorer_WADs.jpg)
+[[images/FileExplorer_WADs.jpg]]
 
 6. Copy all `*.wad` files to `wad/` directory on the USB stick you've used with BlueBomb.
 
@@ -47,9 +47,9 @@ Once you have all WADs you can install them on your Wii Mini. To do this you nee
 2. Select `USB Mass Storage Device`.
 3. Go to `wad/` directory and press `1` to install all files in the directory. **CAUTION** Make sure there are only files downloaded in the previous step! Other `*.wad` files could be potentially dangerous.
 
-![WiiMod Lite interface showing all IOS files in wad/ directory](/images/WiiModLite_WADs.jpg)
+[[images/WiiModLite_WADs.jpg]]
 4. Confirm installing WAD files.
-   ![WiiMod Lite asks to confirm the operation](/images/WiiModLite_InstallConfirm.jpg)
+[[images/WiiModLite_InstallConfirm.jpg]]
 
 5. Wait a few minutes for WiiMod Lite to finish installing WADs.
 6. Reboot the console.
