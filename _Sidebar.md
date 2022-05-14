@@ -1,1 +1,1 @@
-* Test
+* [Wii Guide](https://wii.guide)
