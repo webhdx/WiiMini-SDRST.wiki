@@ -3,8 +3,8 @@ In order to proceed you need to install Homebrew Channel first. Wii Mini can be 
 
 # Follow specific software guide
 Depending on the wireless module being installed or not, choose correct guide to follow:
-* [Software guide (WiFi module installed)](Software-guide-(WiFi-module-installed).md)
-* [Software guide (no WiFi module)](Software-guide-(no-WiFi-module).md)
+* [Software guide (WiFi module installed)](Software-guide-(WiFi-module-installed))
+* [Software guide (no WiFi module)](Software-guide-(no-WiFi-module))
 
 # Post installation steps
 
