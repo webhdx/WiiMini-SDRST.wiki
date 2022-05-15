@@ -1,1 +1,10 @@
-* [Wii Guide](https://wii.guide)
+- 🏠 [[Home]]
+- Installation steps:
+  - 🔨 [[Hardware|Hardware installation guide]]
+  - 💻 [[Software|Software installation introduction]]
+    - [[Software guide (WiFi module installed)]]
+    - [[Software guide (no WiFi module)]]
+- 📶 [[BONUS: WiFi card installation]]
+- :link: External links:
+  - [Wii Guide](https://wii.guide)
+  - [Wiini SD Patcher](https://github.com/Wii-Mini-Hacking/wiini-sd-patcher)
