@@ -13,3 +13,20 @@ WiFi installation is considerably more difficult than installing WiiMini SDRST k
 | FIL50 | 0402 ferrite bead 120 Ohms | 490-12578-2-ND | it's not required, you can solder bridge it or put 0 Ohm resistor |
 
 # Installation pictures
+You can start with the top of motherboard where WiFi module connector is located. There is also C136 capacitor nearby that you need to solder:
+
+![WiFi card connector](https://raw.githubusercontent.com/wiki/webhdx/WiiMini-SDRST/images/WiFi_Connector.jpg)
+
+Turn the motherboard and add other passive components according to the BOM above. All components you need to solder are marked with red border:
+
+![Passive components on the underside of the board](https://raw.githubusercontent.com/wiki/webhdx/WiiMini-SDRST/images/WiFi_Components.jpeg)
+
+After making sure everything is soldered correctly and there are no solder bridges, especially between the connector legs, you can focus on the bottom case where you need to stick 2 antennas:
+
+
+![Antenna placement](https://raw.githubusercontent.com/wiki/webhdx/WiiMini-SDRST/images/WiFi_Antenna_Placement.jpg)
+![Antenna placement](https://raw.githubusercontent.com/wiki/webhdx/WiiMini-SDRST/images/WiFi_Antenna_Placement_2.jpg)
+
+Connect both antennas to the WiFi card, it's not really important which antenna connects where. Make sure antenna cables are not tangled up and you can easily route them away from SDRST flex cable.
+
+Once ready you can connect WiFi module to the motherboard. It's done, you can now assemble the console fully and focus on doing changes in the software of your Wii Mini.
