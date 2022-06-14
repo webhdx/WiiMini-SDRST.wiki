@@ -4,7 +4,7 @@
 - soldering wire
 - crafting knife
 - drill/dremel tool
-- 2.5mm and 4mm drilling bits
+- 2mm and 4mm drilling bits
 - small file
 
 # Disassemble the console
