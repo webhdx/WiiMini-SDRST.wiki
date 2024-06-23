@@ -8,7 +8,7 @@ The easiest method I found is using NUS Downloader (NUSD) for Windows. It can us
 
 Download latest [NUSD from Wii Brew](https://wiibrew.org/wiki/NUS_Downloader). At the time of writing this guide `v1.9 Mod NUS-Fix - March 23rd, 2022` is the newest version available which is confirmed to be working.
 
-Download `full_backup_latest_ios.nus` script from [the gist I made](https://gist.github.com/webhdx/feaf69d94111680cfe54a3e818fbe763) and save it on your computer.
+Download `full_backup_latest_ios.nus` script from [the gist I made](https://gist.github.com/webhdx/c70246ae0603351484882e004625fafb) and save it on your computer.
 
 ### Downloading IOS modules
 1. Launch NUS Downloader.
