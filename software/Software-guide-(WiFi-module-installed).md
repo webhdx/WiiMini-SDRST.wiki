@@ -38,7 +38,11 @@ You are all done with downloading IOS files. Now we need to grab System Menu and
 5. Go to `titles/` directory and use file explorer to find all `*.wad` files.
 6. Copy EULA and System Menu WAD files to `wad/` directory on USB stick.
 
-## Installing WADs on the console
+## Installing WADs on the console (outdated)
+
+> [!WARNING]  
+> WiiMod Lite is no longer recommended. Use [YAWM ModMii Edition](https://wii.hacks.guide/yawmme) instead.
+
 Once you have all WADs you can install them on your Wii Mini. To do this you need to grab WiiMod Lite. You can use this guide: https://wii.guide/wiimodlite.html to get a brief overview on installing WADs, there is also a link to download the app.
 
 **Be careful! Installing WADs is very dangerous and can brick your console. I do not take responsibility for anything you do by following this guide. Do it at your own risk. You've been warned.**
